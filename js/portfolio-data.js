@@ -47,7 +47,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/cargomatic.png",
     "href": "https://cargomatic.com/",
-    "photo": "assets/companies/cargomatic.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -60,7 +60,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/zanskar.png",
     "href": "https://zanskar.com/",
-    "photo": "assets/companies/zanskar.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -112,7 +112,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/bonsai.svg",
     "href": "https://bonsairobotics.ai/",
-    "photo": "assets/companies/farm-ng.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -255,7 +255,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "IPO",
     "logo": "assets/logos/alibaba.svg",
     "href": "https://www.alibabagroup.com/en-US/",
-    "photo": "assets/companies/alibaba.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -476,7 +476,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/everestlabs.svg",
     "href": "https://everestlabs.ai/",
-    "photo": "assets/companies/everestlabs.webp",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -489,7 +489,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/ampcontrol.png",
     "href": "https://www.ampcontrol.io/",
-    "photo": "assets/companies/ampcontrol.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -658,7 +658,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/spectacular-labs.svg",
     "href": "https://www.spectacularlabs.com/",
-    "photo": "assets/companies/spectacular-labs.webp",
+    "photo": "",
     "closed": false,
     "logoHasName": false
   },
