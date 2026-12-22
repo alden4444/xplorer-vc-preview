@@ -242,7 +242,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "Acquired by US Bank",
     "logo": "assets/logos/talech.png",
     "href": "",
-    "photo": "assets/companies/talech.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
