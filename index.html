@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xplorer Capital | Transforming Traditional Industries</title>
+  <meta name="description" content="Xplorer backs founders building technologies that transform traditional industries.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none';">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="stylesheet" href="css/fonts.css?v=20">
+  <link rel="stylesheet" href="css/tokens.css?v=20">
+  <link rel="stylesheet" href="css/layout.css?v=20">
+  <link rel="stylesheet" href="css/sections.css?v=20">
+</head>
+<body>
+  <a class="skip-link" href="#overview">Skip to content</a>
+
+  <div class="shell">
+    <!-- Mobile Top Bar -->
+    <header class="mobile-bar">
+      <a class="mobile-bar__logo" href="#overview" data-page-target="overview" aria-label="Xplorer Capital">
+        <img src="assets/xplorer-capital-light.svg" alt="Xplorer Capital" width="112" height="24">
+      </a>
+      <button
+        class="mobile-bar__toggle"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+      >
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+      <ul class="mobile-drawer__list">
+        <li><a class="mobile-drawer__link is-active" href="#overview" data-page-target="overview" aria-current="page">Overview</a></li>
+        <li><a class="mobile-drawer__link" href="#thesis" data-page-target="thesis">Who we are</a></li>
+        <li><a class="mobile-drawer__link" href="#firm" data-page-target="firm">How we work</a></li>
+        <li><a class="mobile-drawer__link" href="#portfolio" data-page-target="portfolio">Portfolio</a></li>
+      </ul>
+    </nav>
+
+    <!-- 100% Locked Left Rail (never moves) -->
+    <aside class="rail" aria-label="Site navigation">
+      <div class="rail__brand">
+        <a class="rail__logo" href="#overview" data-page-target="overview" aria-label="Xplorer Capital">
+          <img src="assets/xplorer-capital-light.svg" alt="Xplorer Capital" width="140" height="30">
+        </a>
+      </div>
+
+      <nav class="rail__nav-wrap" aria-label="Homepage pages">
+        <ul class="rail__nav-list">
+          <li><a class="rail__nav-link is-active" href="#overview" data-page-target="overview" aria-current="page">Overview<span class="rail__dot" aria-hidden="true"></span></a></li>
+          <li><a class="rail__nav-link" href="#thesis" data-page-target="thesis">Who we are<span class="rail__dot" aria-hidden="true"></span></a></li>
+          <li><a class="rail__nav-link" href="#firm" data-page-target="firm">How we work<span class="rail__dot" aria-hidden="true"></span></a></li>
+          <li><a class="rail__nav-link" href="#portfolio" data-page-target="portfolio">Portfolio<span class="rail__dot" aria-hidden="true"></span></a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Locked Right Stage: Stationary Shader + Stationary Horizontal Hairline + Rotary Wheel -->
+    <main class="stage">
+      <div id="hero-shader" class="stage__shader" aria-hidden="true"></div>
+      <div class="stage__datum" aria-hidden="true"></div>
+
+      <div class="wheel">
+        <!-- Page 0 · Overview (Pure, minimal hero — no photos) -->
+        <section id="overview" class="page" data-page="0" data-state="active" aria-label="Overview">
+          <div class="page__upper">
+            <h1 class="display-title">Transforming traditional<br>industries</h1>
+          </div>
+          <div class="page__lower">
+            <div class="hero-lower-row">
+              <a class="tonal-pill" href="#portfolio" data-page-target="portfolio">View the portfolio →</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Page 1 · Who we are + Full-Bleed Architectural Photo Column -->
+        <section id="thesis" class="page page--split" data-page="1" data-state="below" aria-label="Who we are">
+          <div class="page__upper">
+            <h2 class="section-title">We’ve been in your shoes.</h2>
+          </div>
+          <div class="page__lower">
+            <div class="thesis-lower">
+              <div class="thesis__columns">
+                <p class="thesis__lead">We are entrepreneurs and operators who have built and grown companies ourselves, and who stay close to the companies we back.</p>
+                <p class="thesis__body">We focus on the industries that move goods, make things, grow food and power the world, where technology can change how the work gets done. We invest at Seed, Series A and Series B, and we stay for the long run.</p>
+              </div>
+              <div class="facts" aria-label="Key facts">
+                <div class="fact">
+                  <span class="fact__label">Founded</span>
+                  <span class="fact__value">2011</span>
+                  <span class="fact__sub">Menlo Park, CA</span>
+                </div>
+                <div class="fact">
+                  <span class="fact__label">Stages</span>
+                  <span class="fact__value">Seed–B</span>
+                  <span class="fact__sub">Early-stage</span>
+                </div>
+                <div class="fact">
+                  <span class="fact__label">Portfolio</span>
+                  <span class="fact__value">58</span>
+                  <span class="fact__sub">Companies backed</span>
+                </div>
+                <div class="fact">
+                  <span class="fact__label">Exits</span>
+                  <span class="fact__value">16</span>
+                  <span class="fact__sub">Including 4 IPOs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <figure class="page__media-upper media-cell is-clickable" data-gallery="thesis-top" data-autoplay="5400">
+            <a class="media-cell__link" href="https://www.path-robotics.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Path Robotics">
+              <img class="media-cell__img is-active" data-slide="path" data-label="Path Robotics" data-href="https://www.path-robotics.com/" src="assets/companies/path-robotics.jpg" alt="Path Robotics intelligent welding robot">
+              <img class="media-cell__img" data-slide="pattern" data-label="Pattern Labs" data-href="https://www.patternlabs.ai/" src="assets/companies/pattern-labs.jpg" alt="Pattern Labs autonomous airport baggage shuttles">
+              <img class="media-cell__img" data-slide="stridar" data-label="Stridar" data-href="https://stridar.com/" src="assets/companies/stridar.jpg" alt="Stridar modular robotic vehicle">
+              <img class="media-cell__img" data-slide="everestlabs" data-label="EverestLabs" data-href="https://everestlabs.ai/" src="assets/companies/everestlabs.webp" alt="EverestLabs recycling facility robotics">
+            </a>
+            <figcaption class="media-cell__cap"><span data-gallery-caption>Path Robotics</span><span class="media-cell__ext" aria-hidden="true">↗</span></figcaption>
+          </figure>
+          <figure class="page__media-lower media-cell is-clickable" data-gallery="thesis-bottom" data-autoplay="6700">
+            <a class="media-cell__link" href="https://www.twelve.co/" target="_blank" rel="noopener noreferrer" aria-label="Visit Twelve">
+              <img class="media-cell__img is-active" data-slide="twelve" data-label="Twelve" data-href="https://www.twelve.co/" src="assets/companies/twelve.jpg" alt="Twelve carbon-transformation industrial facility">
+              <img class="media-cell__img" data-slide="zanskar" data-label="Zanskar" data-href="https://zanskar.com/" src="assets/companies/zanskar.jpg" alt="Zanskar geothermal power facility">
+              <img class="media-cell__img" data-slide="zoox" data-label="Zoox" data-href="https://zoox.com/" src="assets/companies/zoox.jpg" alt="Zoox autonomous robotaxi">
+            </a>
+            <figcaption class="media-cell__cap"><span data-gallery-caption>Twelve</span><span class="media-cell__ext" aria-hidden="true">↗</span></figcaption>
+          </figure>
+        </section>
+
+        <!-- Page 2 · How we work -->
+        <section id="firm" class="page page--split" data-page="2" data-state="below" aria-label="How we work">
+          <div class="page__upper">
+            <div class="upper-heading-col">
+              <h2 class="section-title">We’re here to help</h2>
+            </div>
+          </div>
+          <div class="page__lower">
+            <div class="firm-lower">
+              <ol class="principles-list">
+                <li class="principle-row">
+                  <span class="principle-row__title">Long-term partners</span>
+                  <p class="principle-row__desc">We back companies early and stay with them, often from seed through exit.</p>
+                </li>
+                <li class="principle-row">
+                  <span class="principle-row__title">Experience and connections</span>
+                  <p class="principle-row__desc">We have built, grown and sold companies, and bring operating experience and relationships to the table.</p>
+                </li>
+                <li class="principle-row">
+                  <span class="principle-row__title">Founders first</span>
+                  <p class="principle-row__desc">We work for the founders: close to the team, practical, and there when it counts.</p>
+                </li>
+              </ol>
+
+              <div class="firm-meta" aria-label="Approach and base camp">
+                <div class="firm-meta__col">
+                  <span class="fact__label">Approach</span>
+                  <span class="firm-meta__val">Seed through Series B</span>
+                  <span class="fact__sub">Early-stage venture capital for teams transforming traditional industries.</span>
+                </div>
+                <div class="firm-meta__col">
+                  <span class="fact__label">Base camp</span>
+                  <span class="firm-meta__val">Menlo Park, California</span>
+                  <span class="fact__sub">37.45° N 122.18° W</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <figure class="page__media-upper media-cell is-clickable" data-gallery="firm-top" data-autoplay="5800">
+            <a class="media-cell__link" href="https://www.zipline.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Zipline">
+              <img class="media-cell__img is-active" data-slide="zipline" data-label="Zipline" data-href="https://www.zipline.com/" src="assets/zipline-drone.jpg" alt="Zipline autonomous delivery drone">
+              <img class="media-cell__img" data-slide="wingcopter" data-label="Wingcopter" data-href="https://wingcopter.com/" src="assets/companies/wingcopter.png" alt="Wingcopter delivery drone">
+              <img class="media-cell__img" data-slide="savioke" data-label="Savioke" data-href="https://relayrobotics.com/" src="assets/companies/relay.jpg" alt="Savioke autonomous delivery robot">
+            </a>
+            <figcaption class="media-cell__cap"><span data-gallery-caption>Zipline</span><span class="media-cell__ext" aria-hidden="true">↗</span></figcaption>
+          </figure>
+          <figure class="page__media-lower media-cell is-clickable" data-gallery="firm-bottom" data-autoplay="7100">
+            <a class="media-cell__link" href="https://farmwise.io/" target="_blank" rel="noopener noreferrer" aria-label="Visit FarmWise">
+              <img class="media-cell__img is-active" data-slide="farmwise" data-label="FarmWise" data-href="https://farmwise.io/" src="assets/farmwise-robot.jpg" alt="FarmWise autonomous agricultural robot">
+              <img class="media-cell__img" data-slide="bonsai" data-label="Bonsai" data-href="https://bonsairobotics.ai/" src="assets/companies/farm-ng.jpg" alt="Bonsai modular electric farm robot">
+              <img class="media-cell__img" data-slide="fourgrowers" data-label="Four Growers" data-href="https://fourgrowers.com/" src="assets/companies/four-growers.jpg" alt="Four Growers greenhouse harvest">
+              <img class="media-cell__img" data-slide="canvas" data-label="Canvas Technology" data-href="" src="assets/canvas-robot.jpg" alt="Canvas Technology autonomous robot">
+            </a>
+            <figcaption class="media-cell__cap"><span data-gallery-caption>FarmWise</span><span class="media-cell__ext" aria-hidden="true">↗</span></figcaption>
+          </figure>
+        </section>
+
+        <!-- Page 3 · Unified 53-Company Portfolio (scrollable cleanly below the stationary datum hairline) -->
+        <section id="portfolio" class="page page--portfolio" data-page="3" data-state="below" aria-label="Portfolio">
+          <div class="page__upper">
+            <div class="pf-header">
+              <div class="pf-header__titles">
+                <h2 class="section-title">58 companies. 16 exits.</h2>
+                <p class="pf-header__count" id="pf-count">Showing 58 of 58</p>
+              </div>
+              <div class="pf-controls">
+                <div class="pf-filters" role="group" aria-label="Filter portfolio">
+                  <button type="button" class="pf-filter is-active" data-pf-filter="all" aria-pressed="true">All 58</button>
+                  <button type="button" class="pf-filter" data-pf-filter="exit" aria-pressed="false">Exits 16</button>
+                </div>
+                <div class="pf-search-wrap">
+                  <label class="sr-only" for="pf-search">Search portfolio by keyword</label>
+                  <input
+                    id="pf-search"
+                    class="pf-search"
+                    type="search"
+                    placeholder="Search by keyword…"
+                    autocomplete="off"
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="page__lower pf-scroll" id="pf-scroll">
+            <ul id="pf-grid" class="pf-grid" aria-label="Portfolio companies"></ul>
+            <p id="pf-empty" class="pf-empty" hidden>No companies match your search.</p>
+            <footer class="footer-quiet pf-footer">
+              <p class="footer-quiet__disclaimer">This website is for informational purposes only. Nothing on it is an offer to sell, or a solicitation of an offer to buy, any security or interest in any fund. Portfolio companies shown are those listed by Xplorer Capital; logos and names belong to their owners.</p>
+              <span class="footer-quiet__meta">Menlo Park, CA · © 2026 Xplorer Capital</span>
+            </footer>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/portfolio-data.js?v=20" defer></script>
+  <script src="js/main.js?v=20" defer></script>
+  <script src="js/shader.js?v=20" defer></script>
+</body>
+</html>

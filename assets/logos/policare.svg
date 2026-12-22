@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="27.5 23.5 720 720">
+<title>PoliCare</title>
+<defs>
+  <linearGradient id="n" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0C2A47"/><stop offset="1" stop-color="#12466A"/></linearGradient>
+  <linearGradient id="t" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#1C8A8E"/><stop offset="1" stop-color="#2BB9A2"/></linearGradient>
+</defs>
+<path d="M175 45 L175 305 L362 478 L362 235 C362 150 292 86 175 45 Z" fill="url(#n)"/>
+<path d="M383 478 L383 235 C383 145 455 78 597 45 L597 292 C597 311 588 320 570 322 C468 336 402 398 383 478 Z" fill="url(#t)"/>
+<path d="M70 230 L158 230 L158 318 L348 494 L70 494 Z" fill="url(#n)"/>
+<path d="M612 230 L705 230 L705 494 L399 494 C416 420 484 354 586 339 C604 336 612 326 612 306 Z" fill="url(#t)"/>
+<path d="M165 512 L368 512 C368 614 298 690 165 705 Z" fill="#0C2A47"/>
+<path d="M386 512 L608 512 L608 722 C528 662 440 592 386 512 Z" fill="#0C2A47"/>
+</svg>

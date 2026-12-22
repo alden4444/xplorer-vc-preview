@@ -1,0 +1,526 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  color-scheme: dark;
+  height: 100%;
+  overflow: hidden;
+  background-color: var(--ink);
+  color: var(--fog);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: fixed;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  background: var(--ink-2);
+  color: var(--white);
+  border: 1px solid var(--hair-strong);
+  padding: 10px 16px;
+  font-family: var(--font-sans);
+  font-size: 12px;
+}
+
+.skip-link:focus {
+  left: 16px;
+  top: 16px;
+}
+
+/* 100% Locked Shell: background, left rail, vertical hairline, and horizontal hairline NEVER move */
+.shell {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--rail-width) minmax(0, 1fr);
+  height: 100dvh;
+  width: 100%;
+  overflow: hidden;
+  background-color: var(--ink);
+}
+
+/* Fixed Left Rail */
+.rail {
+  position: relative;
+  z-index: 10;
+  height: 100dvh;
+  border-right: 1px solid var(--hair);
+  display: flex;
+  flex-direction: column;
+  background-color: var(--ink);
+  user-select: none;
+}
+
+.rail__brand {
+  height: var(--hero-datum);
+  flex-shrink: 0;
+  padding: 28px 32px;
+  display: flex;
+  align-items: flex-start;
+  border-bottom: 1px solid var(--hair);
+}
+
+.rail__logo {
+  display: inline-block;
+  width: 140px;
+}
+
+.rail__logo img {
+  width: 140px;
+  height: 30px;
+}
+
+.rail__nav-wrap {
+  padding: 0 32px;
+}
+
+.rail__nav-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.rail__nav-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 44px;
+  border-bottom: 1px solid var(--hair);
+  font-size: 15px;
+  font-weight: 400;
+  color: #a9b8cb;
+  text-align: left;
+  transition: color 0.2s ease;
+}
+
+.rail__nav-link:hover {
+  color: var(--fog);
+}
+
+.rail__nav-link[aria-current="page"],
+.rail__nav-link.is-active {
+  color: var(--white);
+  font-weight: 500;
+}
+
+.rail__dot {
+  width: 5px;
+  height: 5px;
+  background-color: var(--white);
+  opacity: 0;
+  transform: scale(0.5);
+  flex-shrink: 0;
+  transition: opacity 0.28s ease, transform 0.28s ease;
+}
+
+.rail__nav-link[aria-current="page"] .rail__dot,
+.rail__nav-link.is-active .rail__dot {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.rail__footer {
+  margin-top: auto;
+  padding: 0 32px 28px;
+}
+
+.rail__directory-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding-top: 16px;
+  border-top: 1px solid var(--hair);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--white);
+  transition: opacity 0.2s ease;
+}
+
+.rail__directory-link:hover {
+  opacity: 0.76;
+}
+
+/* Locked Right Stage: stationary shader + stationary horizontal hairline; ONLY text wheels turn */
+.stage {
+  position: relative;
+  height: 100dvh;
+  min-width: 0;
+  overflow: hidden;
+  perspective: 1200px;
+}
+
+/* Stationary Paper GrainGradient WebGL background */
+.stage__shader {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: radial-gradient(70% 65% at 32% 68%, rgba(47, 106, 168, 0.26) 0%, rgba(15, 36, 64, 0.14) 48%, rgba(8, 17, 30, 0) 100%);
+}
+
+.stage__shader canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Stationary 1px horizontal hairline continuing straight across from the left rail */
+.stage__datum {
+  position: absolute;
+  top: var(--hero-datum);
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-color: var(--hair);
+  z-index: 5;
+  pointer-events: none;
+  transition: opacity 0.35s ease;
+}
+
+.stage.is-portfolio .stage__datum {
+  opacity: 0;
+}
+
+/* Stationary wheel container holding stacked pages */
+.wheel {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+}
+
+/* Individual Wheel Page: shares the exact upper/lower geometry divided by the stationary datum */
+.page {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-rows: var(--hero-datum) minmax(0, 1fr);
+  opacity: 0;
+  pointer-events: none;
+  visibility: hidden;
+  will-change: transform, opacity, filter;
+  transform-origin: center center;
+  transition:
+    transform 0.62s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.52s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.56s cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 0s linear 0.62s;
+}
+
+/* Resting states above and below the wheel */
+.page[data-state="above"] {
+  transform: translate3d(0, -34px, 0) rotateX(6deg);
+  filter: blur(10px);
+  opacity: 0;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+.page[data-state="below"] {
+  transform: translate3d(0, 34px, 0) rotateX(-6deg);
+  filter: blur(10px);
+  opacity: 0;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+.page[data-state="active"] {
+  transform: translate3d(0, 0, 0) rotateX(0deg);
+  filter: blur(0px);
+  opacity: 1;
+  pointer-events: auto;
+  visibility: visible;
+  transition:
+    transform 0.64s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.52s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.56s cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 0s linear 0s;
+}
+
+.page__upper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 0 56px 36px;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.page__lower {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 28px 56px 32px;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* Architectural split pages: crisp editorial left column + full-bleed hairline photo column on the right */
+.page--split {
+  grid-template-columns: minmax(0, 1fr) 380px;
+  grid-template-rows: var(--hero-datum) minmax(0, 1fr);
+}
+
+.page--split .page__upper {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.page--split .page__lower {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.page__media-upper {
+  grid-column: 2;
+  grid-row: 1;
+  position: relative;
+  border-left: 1px solid var(--hair);
+  overflow: hidden;
+  background-color: var(--ink-2);
+}
+
+.page__media-lower {
+  grid-column: 2;
+  grid-row: 2;
+  position: relative;
+  border-left: 1px solid var(--hair);
+  overflow: hidden;
+  background-color: var(--ink-2);
+}
+
+/* Mobile top bar & drawer (hidden on desktop) */
+.mobile-bar,
+.mobile-drawer {
+  display: none;
+}
+
+@media (max-width: 1180px) {
+  :root {
+    --rail-width: 224px;
+  }
+
+  .rail__brand {
+    padding: 24px;
+  }
+
+  .rail__nav-wrap {
+    padding: 0 24px;
+  }
+
+  .page__upper {
+    padding: 0 36px 28px;
+  }
+
+  .page__lower {
+    padding: 24px 36px 28px;
+  }
+
+  .page--split {
+    grid-template-columns: minmax(0, 1fr) 290px;
+  }
+}
+
+/* Mobile falls back to comfortable vertical scroll with pinned top bar */
+@media (max-width: 860px) {
+  html,
+  body {
+    height: auto;
+    overflow: auto;
+  }
+
+  .shell {
+    grid-template-columns: 1fr;
+    height: auto;
+    overflow: visible;
+  }
+
+  .rail,
+  .stage__datum {
+    display: none;
+  }
+
+  .mobile-bar {
+    position: sticky;
+    top: 0;
+    z-index: 60;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: var(--mobile-bar-height);
+    padding: 0 24px;
+    background-color: var(--ink);
+    border-bottom: 1px solid var(--hair);
+  }
+
+  .mobile-bar__logo img {
+    width: 112px;
+    height: 24px;
+  }
+
+  .mobile-bar__toggle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 5px;
+    width: 36px;
+    height: 36px;
+  }
+
+  .mobile-bar__toggle span {
+    display: block;
+    width: 20px;
+    height: 1.5px;
+    background-color: var(--white);
+    transition: transform 0.2s ease;
+  }
+
+  .mobile-bar__toggle[aria-expanded="true"] span:first-child {
+    transform: translateY(3.25px) rotate(45deg);
+  }
+
+  .mobile-bar__toggle[aria-expanded="true"] span:last-child {
+    transform: translateY(-3.25px) rotate(-45deg);
+  }
+
+  .mobile-drawer {
+    position: fixed;
+    top: var(--mobile-bar-height);
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 55;
+    background-color: var(--ink);
+    padding: 12px 24px 32px;
+    display: none;
+    flex-direction: column;
+  }
+
+  .mobile-drawer.is-open {
+    display: flex;
+  }
+
+  .mobile-drawer__list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .mobile-drawer__link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 46px;
+    border-bottom: 1px solid var(--hair);
+    font-size: 15px;
+    color: var(--muted);
+  }
+
+  .mobile-drawer__link[aria-current="page"],
+  .mobile-drawer__link.is-active {
+    color: var(--white);
+    font-weight: 500;
+  }
+
+  .stage {
+    height: auto;
+    overflow: visible;
+    perspective: none;
+  }
+
+  .stage__shader {
+    position: fixed;
+    inset: 0;
+  }
+
+  .wheel {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .page,
+  .page[data-state="above"],
+  .page[data-state="below"],
+  .page[data-state="active"] {
+    position: relative;
+    inset: auto;
+    display: flex;
+    flex-direction: column;
+    opacity: 1;
+    filter: none;
+    transform: none;
+    pointer-events: auto;
+    visibility: visible;
+    transition: none;
+    border-bottom: 1px solid var(--hair);
+  }
+
+  .page__upper {
+    padding: 56px 24px 24px;
+    border-bottom: 1px solid var(--hair);
+  }
+
+  .page__lower {
+    padding: 24px 24px 48px;
+    overflow: visible;
+  }
+
+  .page__media-upper,
+  .page__media-lower {
+    border-left: 0;
+    border-top: 1px solid var(--hair);
+    height: 220px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page,
+  .page[data-state="above"],
+  .page[data-state="below"],
+  .page[data-state="active"] {
+    transition: opacity 0.2s ease;
+    transform: none;
+    filter: none;
+  }
+}

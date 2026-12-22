@@ -1,0 +1,40 @@
+:root {
+  /* Extracted Xplorer Capital dark palette */
+  --ink: #08111e;
+  --ink-2: #0c1828;
+  --ink-3: #112137;
+  --ink-4: #182c47;
+
+  /* Hairlines & blueprint blues */
+  --hair: rgba(127, 178, 234, 0.16);
+  --hair-strong: rgba(127, 178, 234, 0.32);
+  --blue: #4384c5;
+  --blue-deep: #2f6aa8;
+  --blue-bright: #8dbbec;
+
+  /* Text neutrals */
+  --white: #ffffff;
+  --fog: #c9d4e2;
+  --muted: #94a5ba;
+
+  /* Editorial typography pairing */
+  --font-serif: "Newsreader", Georgia, serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  /* Radii */
+  --radius-none: 0px;
+  --radius-pill: 999px;
+
+  /* Locked-frame shell & edge-blur tokens */
+  --rail-width: 300px;
+  --hero-datum: clamp(430px, 54dvh, 520px);
+  --scroll-fade-size: 72px;
+  --tonal-pill-bg: rgba(15, 34, 60, 0.92);
+  --tonal-pill-bg-hover: rgba(25, 53, 90, 0.98);
+  --tonal-pill-border: rgba(141, 187, 236, 0.38);
+  --tonal-pill-border-hover: rgba(141, 187, 236, 0.68);
+  --row-hover: rgba(127, 178, 234, 0.035);
+  --media-filter-rest: saturate(0.32) contrast(0.92) brightness(0.78);
+  --focus-ring: #8dbbec;
+  --mobile-bar-height: 56px;
+}
