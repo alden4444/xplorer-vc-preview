@@ -99,7 +99,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/gather.png",
     "href": "https://gather.ai/",
-    "photo": "assets/companies/gather-ai.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -177,7 +177,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "IPO",
     "logo": "assets/logos/uber.png",
     "href": "",
-    "photo": "assets/companies/uber.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -190,7 +190,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "IPO",
     "logo": "assets/logos/fiscalnote.png",
     "href": "",
-    "photo": "assets/companies/fiscalnote.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -216,7 +216,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "Acquired by ESW",
     "logo": "assets/logos/scalefast.svg",
     "href": "https://esw.com/",
-    "photo": "assets/companies/scalefast.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -229,7 +229,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "Acquired by PE Group",
     "logo": "assets/logos/spaceiq.png",
     "href": "",
-    "photo": "assets/companies/spaceiq.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -307,7 +307,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "Acquired by Toro",
     "logo": "assets/logos/left-hand-robotics.png",
     "href": "",
-    "photo": "assets/companies/left-hand-robotics.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -333,7 +333,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "Acquired by STI",
     "logo": "assets/logos/gofactory.png",
     "href": "",
-    "photo": "assets/companies/gofactory.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -346,7 +346,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "Acquired by InComm Payments",
     "logo": "assets/logos/zenda.png",
     "href": "",
-    "photo": "assets/companies/zenda.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -410,7 +410,7 @@ window.XPLORER_PORTFOLIO = [
     "ipo": false,
     "outcome": "",
     "logo": "assets/logos/policare.svg",
-    "photo": "assets/companies/policare.jpg",
+    "photo": "",
     "href": "https://policare.ai/",
     "closed": false,
     "logoHasName": false
@@ -450,7 +450,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/burro.png",
     "href": "",
-    "photo": "assets/companies/burro.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -502,7 +502,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/emitwise.png",
     "href": "https://emitwise.com/",
-    "photo": "assets/companies/emitwise.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -515,7 +515,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/pachama.png",
     "href": "https://relae.co/",
-    "photo": "assets/companies/pachama.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -528,7 +528,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/tesorio.svg",
     "href": "https://www.tesorio.com/",
-    "photo": "assets/companies/tesorio.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -632,7 +632,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/enhatch.png",
     "href": "https://www.enhatch.com/",
-    "photo": "assets/companies/enhatch.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -684,7 +684,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/zuno-medical.png",
     "href": "https://zunomedical.com/",
-    "photo": "assets/companies/zuno-medical.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": false
   },
@@ -710,7 +710,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/magway.png",
     "href": "",
-    "photo": "assets/companies/magway.jpg",
+    "photo": "",
     "closed": true,
     "logoHasName": true
   },
@@ -723,7 +723,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/modbot.png",
     "href": "",
-    "photo": "assets/companies/modbot.jpg",
+    "photo": "",
     "closed": true,
     "logoHasName": false
   },
