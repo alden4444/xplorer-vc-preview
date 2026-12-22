@@ -418,7 +418,7 @@ window.XPLORER_PORTFOLIO = [
   {
     "name": "Rise & Puff",
     "desc": "Clean-ingredient tortillas and quesadillas",
-    "sector": "Consumer",
+    "sector": "Automation",
     "exit": false,
     "ipo": false,
     "outcome": "",
