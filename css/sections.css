@@ -493,20 +493,19 @@
 }
 
 .pf-card__wordmark {
+  height: 22px;
   max-width: 148px;
-  max-height: 24px;
   width: auto;
-  height: auto;
   object-fit: contain;
   object-position: left center;
   opacity: 0.94;
+  flex-shrink: 0;
 }
 
 .pf-card__icon {
-  max-width: 24px;
-  max-height: 22px;
+  height: 22px;
+  max-width: 26px;
   width: auto;
-  height: auto;
   object-fit: contain;
   opacity: 0.92;
   flex-shrink: 0;
