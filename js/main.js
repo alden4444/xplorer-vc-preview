@@ -109,7 +109,13 @@
       const idWrap = document.createElement('div');
       idWrap.className = 'pf-card__id';
 
-      if (c.logo && c.logoHasName) {
+      // Avoid duplicating wordmark when the top frame already displays the logo plate
+      if (!c.photo && c.logo && c.logoHasName) {
+        const nameEl = document.createElement('span');
+        nameEl.className = 'pf-card__name';
+        nameEl.textContent = c.name;
+        idWrap.appendChild(nameEl);
+      } else if (c.logo && c.logoHasName) {
         const wordmark = document.createElement('img');
         wordmark.className = 'pf-card__wordmark';
         wordmark.src = c.logo;
@@ -117,7 +123,7 @@
         wordmark.loading = 'lazy';
         idWrap.appendChild(wordmark);
       } else {
-        if (c.logo) {
+        if (c.photo && c.logo) {
           const icon = document.createElement('img');
           icon.className = 'pf-card__icon';
           icon.src = c.logo;

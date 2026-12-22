@@ -203,7 +203,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "IPO",
     "logo": "assets/logos/square.svg",
     "href": "https://squareup.com/",
-    "photo": "assets/companies/square.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -268,7 +268,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "Acquired by Abbott",
     "logo": "assets/logos/bigfoot.png",
     "href": "",
-    "photo": "assets/companies/bigfoot-biomedical.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -320,7 +320,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "Acquired by Dentsu",
     "logo": "assets/logos/svgmedia.png",
     "href": "",
-    "photo": "assets/companies/svg-media.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -541,7 +541,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/cloudcall.png",
     "href": "https://cloudcall.com/",
-    "photo": "assets/companies/cloudcall.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -554,7 +554,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/docyt.webp",
     "href": "https://www.docyt.com/",
-    "photo": "assets/companies/docyt.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -567,7 +567,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/airkit.png",
     "href": "",
-    "photo": "assets/companies/airkit.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -580,7 +580,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/anyroad.png",
     "href": "",
-    "photo": "assets/companies/anyroad.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -593,7 +593,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/beacon.png",
     "href": "https://www.beacon.com/",
-    "photo": "assets/companies/beacon.webp",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -606,7 +606,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/digisure.png",
     "href": "https://digisure.ai/",
-    "photo": "assets/companies/digisure.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -619,7 +619,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/durable.png",
     "href": "https://durable.com/",
-    "photo": "assets/companies/durable.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -645,7 +645,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/saltmine.png",
     "href": "https://www.saltmine.com/",
-    "photo": "assets/companies/saltmine.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -671,7 +671,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/viabot.png",
     "href": "https://viabot.com/",
-    "photo": "assets/companies/viabot.jpg",
+    "photo": "",
     "closed": false,
     "logoHasName": true
   },
@@ -697,7 +697,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/edify.png",
     "href": "",
-    "photo": "assets/companies/edify.jpg",
+    "photo": "",
     "closed": true,
     "logoHasName": false
   },
@@ -736,7 +736,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/orro.png",
     "href": "",
-    "photo": "assets/companies/orro.jpg",
+    "photo": "",
     "closed": true,
     "logoHasName": false
   },
@@ -749,7 +749,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/reva.svg",
     "href": "",
-    "photo": "assets/companies/reva-tech.jpg",
+    "photo": "",
     "closed": true,
     "logoHasName": true
   }
