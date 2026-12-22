@@ -450,7 +450,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/burro.png",
     "href": "",
-    "photo": "",
+    "photo": "assets/companies/burro.jpg",
     "closed": false,
     "logoHasName": true
   },
@@ -671,7 +671,7 @@ window.XPLORER_PORTFOLIO = [
     "outcome": "",
     "logo": "assets/logos/viabot.png",
     "href": "https://viabot.com/",
-    "photo": "",
+    "photo": "assets/companies/viabot.jpg",
     "closed": false,
     "logoHasName": true
   },
