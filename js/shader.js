@@ -93,9 +93,9 @@
 
   const presets = [
     {
-      colors: ['#0f2440', '#1d4473', '#2f6aa8', '#0b192c'].map(hexToVec4),
+      colors: ['#102746', '#214e83', '#3b7bbf', '#0b192d'].map(hexToVec4),
       softness: 0.85,
-      intensity: 0.34,
+      intensity: 0.4,
       scale: 1.15,
       rotation: 0,
       offsetX: 0.25,
