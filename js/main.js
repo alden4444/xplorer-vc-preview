@@ -27,6 +27,7 @@
 
     const activeId = pages[activeIndex].id;
     if (stageEl) {
+      stageEl.dataset.stagePage = String(activeIndex);
       stageEl.classList.toggle('is-overview', activeId === 'overview');
       stageEl.classList.toggle('is-portfolio', activeId === 'portfolio');
     }
@@ -352,68 +353,6 @@
 
   // Architectural full-bleed media cells (live link sync + alternating crossfade)
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  // Full-bleed atmospheric hero photography on Overview (Path Robotics, Canvas Technology, Pattern Labs)
-  const heroImgs = Array.from(document.querySelectorAll('.stage__hero-img[data-hero-slide]'));
-  const heroTicks = Array.from(document.querySelectorAll('.hero-tick[data-hero-target]'));
-  const heroCaptionLink = document.getElementById('hero-caption-link');
-  const heroCaptionLabel = document.getElementById('hero-caption-label');
-
-  if (heroImgs.length) {
-    let heroCurrent = 0;
-    let heroTimer = null;
-
-    function showHeroSlide(index) {
-      heroCurrent = ((index % heroImgs.length) + heroImgs.length) % heroImgs.length;
-      const activeImg = heroImgs[heroCurrent];
-
-      heroImgs.forEach((img, i) => img.classList.toggle('is-active', i === heroCurrent));
-      heroTicks.forEach((btn, i) => {
-        const match = i === heroCurrent;
-        btn.classList.toggle('is-active', match);
-        btn.setAttribute('aria-selected', match ? 'true' : 'false');
-      });
-
-      const label = activeImg.dataset.heroLabel || '';
-      const href = (activeImg.dataset.heroHref || '').trim();
-      if (heroCaptionLabel) heroCaptionLabel.textContent = label;
-      if (heroCaptionLink) {
-        if (href) {
-          heroCaptionLink.setAttribute('href', href);
-          heroCaptionLink.setAttribute('target', '_blank');
-          heroCaptionLink.setAttribute('rel', 'noopener noreferrer');
-          heroCaptionLink.setAttribute('aria-label', `Visit ${label}`);
-          heroCaptionLink.classList.add('is-clickable');
-        } else {
-          heroCaptionLink.removeAttribute('href');
-          heroCaptionLink.removeAttribute('target');
-          heroCaptionLink.removeAttribute('rel');
-          heroCaptionLink.setAttribute('aria-label', label);
-          heroCaptionLink.classList.remove('is-clickable');
-        }
-      }
-    }
-
-    function restartHeroTimer() {
-      if (reduceMotion || heroImgs.length < 2) return;
-      clearInterval(heroTimer);
-      heroTimer = setInterval(() => {
-        if (activeIndex === 0 || !isDesktop()) {
-          showHeroSlide(heroCurrent + 1);
-        }
-      }, 7200);
-    }
-
-    heroTicks.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        showHeroSlide(Number(btn.dataset.heroTarget) || 0);
-        restartHeroTimer();
-      });
-    });
-
-    showHeroSlide(0);
-    restartHeroTimer();
-  }
 
   document.querySelectorAll('[data-gallery]').forEach((root) => {
     const imgs = Array.from(root.querySelectorAll('.media-cell__img'));
