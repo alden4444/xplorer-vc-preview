@@ -10,8 +10,8 @@
   <link rel="icon" href="assets/favicon.ico">
   <link rel="stylesheet" href="css/fonts.css?v=20">
   <link rel="stylesheet" href="css/tokens.css?v=20">
-  <link rel="stylesheet" href="css/layout.css?v=20">
-  <link rel="stylesheet" href="css/sections.css?v=22">
+  <link rel="stylesheet" href="css/layout.css?v=22">
+  <link rel="stylesheet" href="css/sections.css?v=23">
 </head>
 <body>
   <a class="skip-link" href="#overview">Skip to content</a>
@@ -61,20 +61,59 @@
       </nav>
     </aside>
 
-    <!-- Locked Right Stage: Stationary Shader + Stationary Horizontal Hairline + Rotary Wheel -->
-    <main class="stage">
+    <!-- Locked Right Stage: Stationary Shader + Atmospheric Hero Media + Stationary Horizontal Hairline + Rotary Wheel -->
+    <main class="stage is-overview">
       <div id="hero-shader" class="stage__shader" aria-hidden="true"></div>
+      <div class="stage__hero-media" id="hero-media" aria-hidden="true">
+        <img
+          class="stage__hero-img stage__hero-img--path is-active"
+          src="assets/companies/path-robotics.jpg"
+          alt=""
+          data-hero-slide="0"
+          data-hero-label="Path Robotics"
+          data-hero-href="https://www.path-robotics.com/"
+        >
+        <img
+          class="stage__hero-img stage__hero-img--canvas"
+          src="assets/canvas-robot.jpg"
+          alt=""
+          data-hero-slide="1"
+          data-hero-label="Canvas Technology"
+          data-hero-href=""
+        >
+        <img
+          class="stage__hero-img stage__hero-img--pattern"
+          src="assets/companies/pattern-labs.jpg"
+          alt=""
+          data-hero-slide="2"
+          data-hero-label="Pattern Labs"
+          data-hero-href="https://www.patternlabs.ai/"
+        >
+      </div>
       <div class="stage__datum" aria-hidden="true"></div>
 
       <div class="wheel">
-        <!-- Page 0 · Overview (Pure, minimal hero — no photos) -->
+        <!-- Page 0 · Overview (Full-bleed atmospheric hero over morphing shader) -->
         <section id="overview" class="page" data-page="0" data-state="active" aria-label="Overview">
           <div class="page__upper">
             <h1 class="display-title">Transforming traditional<br>industries</h1>
           </div>
           <div class="page__lower">
-            <div class="hero-lower-row">
-              <a class="tonal-pill" href="#portfolio" data-page-target="portfolio">View the portfolio →</a>
+            <div class="hero-lower">
+              <div class="hero-lower-row">
+                <a class="tonal-pill" href="#portfolio" data-page-target="portfolio">View the portfolio →</a>
+              </div>
+              <div class="hero-caption-bar">
+                <a class="hero-caption__link is-clickable" id="hero-caption-link" href="https://www.path-robotics.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Path Robotics">
+                  <span id="hero-caption-label">Path Robotics</span>
+                  <span class="hero-caption__ext" aria-hidden="true">↗</span>
+                </a>
+                <div class="hero-ticks" role="tablist" aria-label="Featured portfolio imagery">
+                  <button type="button" class="hero-tick is-active" data-hero-target="0" aria-label="Show Path Robotics" aria-selected="true"></button>
+                  <button type="button" class="hero-tick" data-hero-target="1" aria-label="Show Canvas Technology" aria-selected="false"></button>
+                  <button type="button" class="hero-tick" data-hero-target="2" aria-label="Show Pattern Labs" aria-selected="false"></button>
+                </div>
+              </div>
             </div>
           </div>
         </section>
@@ -230,7 +269,7 @@
   </div>
 
   <script src="js/portfolio-data.js?v=27" defer></script>
-  <script src="js/main.js?v=23" defer></script>
+  <script src="js/main.js?v=24" defer></script>
   <script src="js/shader.js?v=21" defer></script>
 </body>
 </html>

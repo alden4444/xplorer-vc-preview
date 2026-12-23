@@ -203,6 +203,73 @@ button {
   display: block;
 }
 
+/* Stationary full-bleed atmospheric hero photography (blends with shader on Overview, dissolves into pure shader on other pages) */
+.stage__hero-media {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.stage.is-overview .stage__hero-media {
+  opacity: 1;
+}
+
+.stage__hero-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background:
+    linear-gradient(95deg, rgba(8, 17, 30, 0.84) 0%, rgba(8, 17, 30, 0.56) 44%, rgba(8, 17, 30, 0.24) 100%),
+    linear-gradient(180deg, rgba(8, 17, 30, 0.26) 0%, rgba(8, 17, 30, 0.08) 44%, rgba(8, 17, 30, 0.64) 100%);
+}
+
+.stage__hero-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transform: scale(1.045);
+  filter: saturate(0.74) contrast(1.06) brightness(0.84);
+  transition:
+    opacity 1.15s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 1.8s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.stage__hero-img.is-active {
+  opacity: 0.72;
+  transform: scale(1);
+}
+
+.stage__hero-img--path {
+  object-position: 62% 48%;
+}
+
+.stage__hero-img--canvas {
+  object-position: 54% 58%;
+  filter: saturate(0.76) contrast(1.06) brightness(0.86);
+}
+
+.stage__hero-img--canvas.is-active {
+  opacity: 0.78;
+}
+
+.stage__hero-img--pattern {
+  object-position: 56% 52%;
+  filter: saturate(0.76) contrast(1.06) brightness(0.78);
+}
+
+.stage__hero-img--pattern.is-active {
+  opacity: 0.68;
+}
+
 /* Stationary 1px horizontal hairline continuing straight across from the left rail */
 .stage__datum {
   position: absolute;
@@ -474,6 +541,32 @@ button {
     inset: 0;
   }
 
+  .stage__hero-media {
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: auto;
+    height: 74svh;
+    min-height: 480px;
+    max-height: 640px;
+    opacity: 1;
+  }
+
+  #overview {
+    height: 74svh;
+    min-height: 480px;
+    max-height: 640px;
+    justify-content: flex-end;
+  }
+
+  #overview .page__upper {
+    margin-top: auto;
+  }
+
+  #overview .page__lower {
+    padding-bottom: 24px;
+  }
+
   .wheel {
     display: flex;
     flex-direction: column;
@@ -494,6 +587,7 @@ button {
     visibility: visible;
     transition: none;
     border-bottom: 1px solid var(--hair);
+    scroll-margin-top: var(--mobile-bar-height);
   }
 
   .page__upper {
@@ -522,5 +616,11 @@ button {
     transition: opacity 0.2s ease;
     transform: none;
     filter: none;
+  }
+
+  .stage__hero-media,
+  .stage__hero-img {
+    transition: opacity 0.25s ease;
+    transform: none;
   }
 }
